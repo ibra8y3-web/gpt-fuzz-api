@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-*.fuzz.json
-*.results.json
-*.report.html
-dist/
-build/
-*.egg-info/
-.env
